@@ -1,0 +1,63 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.manifest
+*.spec
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- IDE / Editor ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# --- Model Weights & Checkpoints ---
+pretrained/
+checkpoints/
+*.pth
+*.pth.tar
+*.pt
+*.h5
+*.onnx
+*.tflite
+*.pkl
+*.joblib
+
+# --- Data & Media ---
+*.npy
+*.npz
+*.csv
+*.tsv
+*.json
+!package.json
+*.mp4
+*.avi
+*.mov
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- OS generated ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs & Misc ---
+*.log
+*.out
+*.err
